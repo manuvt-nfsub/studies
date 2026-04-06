@@ -1,0 +1,5 @@
+{
+  "name": "Audio Forensics Assignment Portal",
+  "description": "A comprehensive portal for distributing audio forensics assignments, guidelines, and generating forensic visualizations.",
+  "requestFramePermissions": []
+}
